@@ -1,2 +1,3 @@
 Hello World!
 Welcome to our IT101 GitHub Lab.
+[Robert Menich] - Information Technology
